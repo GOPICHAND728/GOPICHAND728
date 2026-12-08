@@ -63,12 +63,5 @@ Personal portfolio website built using React.js and Django to showcase projects,
 
 ---
 
-## **📊 GitHub Statistics**
-
-
-
-
-
----
 
 ⭐ **"Learning, Building and Growing Every Day!"**
