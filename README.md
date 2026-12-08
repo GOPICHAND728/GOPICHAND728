@@ -22,6 +22,16 @@ Computer Science and Engineering graduate passionate about software development,
 - **AI & Machine Learning:** RAG, FAISS, Hugging Face Embeddings
 - **Tools:** Git, GitHub, VS Code
 
+
+## 🏆 Certifications
+
+- **Certified Full Stack Python Developer** – Quality Thought Infosystems, Hyderabad
+- **SQL Certification** – HackerRank
+- **Artificial Intelligence Primer** – Infosys Springboard
+- **Cisco Certified Network Associate (CCNA)** – Cisco
+- **Cambridge English Empower – Level C1** – Cambridge
+
+
 ## **🚀 Projects**
 
 ### **1. RBAC-Enabled RAG System**
