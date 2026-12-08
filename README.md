@@ -1,4 +1,4 @@
-\<!-- \*\*GOPICHAND728/GOPICHAND728\*\* is a special repository because its README.md appears on your GitHub profile. -->
+
 
 # **Hi there, I'm Morla Gopichand 👋**
 
