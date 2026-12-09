@@ -68,7 +68,7 @@ Personal portfolio website built using React.js and Django to showcase projects,
 
 - 🔗 **GitHub:** [GOPICHAND728](https://github.com/GOPICHAND728)
 - 💼 **LinkedIn:** [Morla Gopichand](https://www.linkedin.com/in/morlagopichand)
-- 🌐 **Portfolio:** Coming Soon
+- 🌐 **Portfolio:** [morla-gopichand-portifolio](https://agent-6b18e284fb6f2f0--morla-gopichand-portfolio.netlify.app/)
 - 📧 **Email:** [morlagopichand953@gmail.com](mailto\:morlagopichand953@gmail.com)
 
 ---
